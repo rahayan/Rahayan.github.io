@@ -640,3 +640,5 @@ html{font-size:13.5px}
 .hero-status .status-date{white-space:nowrap;margin-top:8px}
 .hero-status .clock{margin-top:10px}
 .hero-status::after{display:none}
+#glow{display:none!important}
+.hero-dots{display:none!important}
