@@ -621,3 +621,4 @@ a{color:inherit;text-decoration:none}
 
 html{font-size:13.5px}
 .about .bio p{line-height:2}
+.hero-main,.hero-status{background:transparent!important;border:none!important;box-shadow:none!important}
