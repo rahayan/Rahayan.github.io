@@ -200,3 +200,14 @@
   }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
   items.forEach(function (el) { io.observe(el); });
 })();
+
+/* keep URL clean: no #hash */
+(function () {
+  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      var t = document.querySelector(a.getAttribute("href"));
+      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: "smooth" }); }
+    });
+  });
+})();
