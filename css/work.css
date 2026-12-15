@@ -10,3 +10,5 @@
 .work-detail .cube{position:absolute;right:-30px;bottom:-30px;width:190px;opacity:.5;pointer-events:none}
 .back{margin:22px 4px}.back a{color:inherit;text-decoration:none;opacity:.8}
 a.slot{text-decoration:none;color:inherit;display:block}
+main{padding-top:110px!important}
+.sec-head{margin-top:0}
