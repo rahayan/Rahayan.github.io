@@ -642,3 +642,5 @@ html{font-size:13.5px}
 .hero-status::after{display:none}
 #glow{display:none!important}
 .hero-dots{display:none!important}
+.hero-dots{display:block!important;height:120px;opacity:.8}
+.hero{padding-bottom:10px}
