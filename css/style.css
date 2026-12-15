@@ -633,3 +633,5 @@ html{font-size:13.5px}
 @media(max-width:900px){.hero-status{position:static;text-align:left;margin-top:20px}.hero-status .online{justify-content:flex-start}}
 .about .bio p{margin:0 0 1.1em}
 .about .bio p{line-height:1.6;margin:0;padding:14px 0}
+.hero-status{right:24px;top:64px}
+.hero-status .online{position:static}
