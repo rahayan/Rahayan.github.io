@@ -622,3 +622,12 @@ a{color:inherit;text-decoration:none}
 html{font-size:13.5px}
 .about .bio p{line-height:2}
 .hero-main,.hero-status{background:transparent!important;border:none!important;box-shadow:none!important}
+.hero{display:block;position:relative;padding-top:18px}
+.hero-main{padding:0}
+.hero-main h1{font-size:clamp(4rem,11vw,9.5rem);line-height:1;margin:.18em 0 .1em}
+.hero-dots{height:150px}
+.hero-status{position:absolute;top:18px;right:0;text-align:right;padding:0;min-height:0}
+.hero-status .online{justify-content:flex-end}
+.hero-status .stats,.hero-status .status-foot,.hero-status .status-label{display:none}
+.hero-status .clock{font-size:1.6rem}
+@media(max-width:900px){.hero-status{position:static;text-align:left;margin-top:20px}.hero-status .online{justify-content:flex-start}}
