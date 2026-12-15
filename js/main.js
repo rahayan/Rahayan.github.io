@@ -212,8 +212,14 @@
   });
 })();
 
-/* loading screen */
-window.addEventListener("load", function () {
-  setTimeout(function () { document.body.classList.add("loaded"); }, 450);
-});
-setTimeout(function () { document.body.classList.add("loaded"); }, 3500);
+/* loading screen: show at least 0.2s */
+(function () {
+  var start = Date.now();
+  function done() {
+    var wait = Math.max(0, 200 - (Date.now() - start));
+    setTimeout(function () { document.body.classList.add("loaded"); }, wait);
+  }
+  if (document.readyState === "complete") done();
+  else window.addEventListener("load", done);
+  setTimeout(function () { document.body.classList.add("loaded"); }, 3500);
+})();
