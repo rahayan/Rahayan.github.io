@@ -212,11 +212,11 @@
   });
 })();
 
-/* loading screen: show at least 0.2s */
+/* loading screen: show at least 0.5s */
 (function () {
   var start = Date.now();
   function done() {
-    var wait = Math.max(0, 200 - (Date.now() - start));
+    var wait = Math.max(0, 500 - (Date.now() - start));
     setTimeout(function () { document.body.classList.add("loaded"); }, wait);
   }
   if (document.readyState === "complete") done();
