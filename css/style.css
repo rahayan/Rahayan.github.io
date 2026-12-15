@@ -636,3 +636,7 @@ html{font-size:13.5px}
 .hero-status{right:24px;top:64px}
 .hero-status .online{position:static}
 #glow{width:260px;height:260px;background:radial-gradient(circle,rgba(232,38,63,.05),rgba(232,38,63,0) 62%)}
+.hero-status{width:max-content;align-items:flex-end;overflow:visible}
+.hero-status .status-date{white-space:nowrap;margin-top:8px}
+.hero-status .clock{margin-top:10px}
+.hero-status::after{display:none}
