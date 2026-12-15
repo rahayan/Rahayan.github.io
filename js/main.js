@@ -213,7 +213,7 @@
       if (glowEl){
         glowPos.x += ((pointer.x > -9000 ? pointer.x : glowPos.x) - glowPos.x) * 0.08;
         glowPos.y += ((pointer.y > -9000 ? pointer.y : glowPos.y) - glowPos.y) * 0.08;
-        glowEl.style.transform = 'translate(' + (glowPos.x - 280) + 'px,' + (glowPos.y - 280) + 'px)';
+        glowEl.style.transform = 'translate(' + (glowPos.x - 130) + 'px,' + (glowPos.y - 130) + 'px)';
       }
       requestAnimationFrame(raf);
     };
