@@ -652,3 +652,5 @@ html{font-size:13.5px}
 .bg-cube{opacity:.14!important}
 .work-row,.link-row{transition:border-color .25s ease,background .25s ease}
 .work-row:hover,.link-row:hover{border-color:rgba(196,30,58,.65)}
+.work .meta .cat{text-transform:none;letter-spacing:.08em}
+#clock.tick{animation:none}
