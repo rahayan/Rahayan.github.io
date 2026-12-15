@@ -645,3 +645,10 @@ html{font-size:13.5px}
 .hero-dots{display:block!important;height:120px;opacity:.8}
 .hero{padding-bottom:10px}
 .hero-dots{display:none!important}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;padding:12px 2px;border-top:1px solid rgba(255,255,255,.14);border-bottom:1px solid rgba(255,255,255,.14);font-family:ui-monospace,monospace;font-size:12px;letter-spacing:.14em;color:#a9a59c}
+.hero-meta .hero-sys{margin-left:auto;color:#c41e3a}
+.hero{padding-bottom:0}
+.label-bar{min-height:42px}
+.bg-cube{opacity:.14!important}
+.work-row,.link-row{transition:border-color .25s ease,background .25s ease}
+.work-row:hover,.link-row:hover{border-color:rgba(196,30,58,.65)}
