@@ -64,7 +64,7 @@
       <span class="state">4件</span>
     </div>
     <div class="works" id="works-grid">
-      <article class="slot featured surface hoverable reveal">
+      <a class="slot featured surface hoverable reveal" href="works/trading-bot.html">
         <span class="main-chip"><i aria-hidden="true"></i>メイン</span>
         <h3>Trading Bot</h3>
         <p>仮想通貨の自動取引Botを開発・検証中。このプロジェクトの中心。</p>
@@ -73,8 +73,8 @@
           <path d="M12 28l38 22 38-22M50 50v44" stroke="rgba(255,255,255,.45)" stroke-width="1.5"/>
         </svg>
         <div class="foot"><b>Bot</b><span>開発・検証中</span></div>
-      </article>
-      <article class="slot surface hoverable reveal" style="--d:.12s">
+      </a>
+      <a class="slot surface hoverable reveal" style="--d:.12s" href="works/rust-browser.html">
         <h3>Rust Browser</h3>
         <p>純Rustで書いた、低メモリなWebブラウザ。現在苦戦中。</p>
         <svg class="cube" viewBox="0 0 100 100" fill="none" aria-hidden="true">
@@ -83,8 +83,8 @@
         </svg>
         <div class="foot"><b>Rust</b><span>苦戦中</span></div>
         <div class="bar" aria-hidden="true"><i></i></div>
-      </article>
-      <article class="slot surface hoverable reveal" style="--d:.24s">
+      </a>
+      <a class="slot surface hoverable reveal" style="--d:.24s" href="works/discord-bot.html">
         <h3>Discord Bot</h3>
         <p>Discord向けのBot開発。</p>
         <svg class="cube" viewBox="0 0 100 100" fill="none" aria-hidden="true">
@@ -92,8 +92,8 @@
           <path d="M12 28l38 22 38-22M50 50v44" stroke="rgba(255,255,255,.45)" stroke-width="1.5"/>
         </svg>
         <div class="foot"><b>Discord</b><span>Bot</span></div>
-      </article>
-      <article class="slot surface hoverable reveal" style="--d:.36s">
+      </a>
+      <a class="slot surface hoverable reveal" style="--d:.36s" href="works/vrchat.html">
         <h3>VRChat</h3>
         <p>アバターやワールドまわりの制作。</p>
         <svg class="cube" viewBox="0 0 100 100" fill="none" aria-hidden="true">
@@ -101,7 +101,7 @@
           <path d="M12 28l38 22 38-22M50 50v44" stroke="#9e2b3f" stroke-width="1.5"/>
         </svg>
         <div class="foot"><b>VRChat</b><span>アバター・ワールド</span></div>
-      </article>
+      </a>
     </div>
   </section>
 
@@ -154,10 +154,10 @@
         <span class="name">Discord</span><span class="jp">Project Hozuki サーバー</span><span class="spacer"></span>
         <span class="chip">まだ未完成</span><span class="arrow" aria-hidden="true">↗</span>
       </a>
-      <div class="link-row surface reveal" style="--d:.1s">
+      <a class="link-row surface reveal" style="--d:.1s" href="https://github.com/rahayan" target="_blank" rel="noopener noreferrer">
         <span class="name">GitHub</span><span class="spacer"></span>
-        <span class="chip">準備中</span><span class="arrow" aria-hidden="true">↗</span>
-      </div>
+        <span class="chip">rahayan</span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
       <div class="link-row surface reveal" style="--d:.2s">
         <span class="name">Distribution</span><span class="spacer"></span>
         <span class="chip">準備中</span><span class="arrow" aria-hidden="true">↗</span>
@@ -176,30 +176,6 @@
   <span class="spacer"></span>
   <span>準備中</span>
 </footer>
-
-<div class="modal-backdrop" id="work-modal" hidden>
-  <div class="modal surface" role="dialog" aria-modal="true"
-       aria-labelledby="modal-title" aria-describedby="modal-desc">
-    <svg class="cube-bg" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-      <path d="M50 6 88 28v44L50 94 12 72V28L50 6Z" stroke="#9e2b3f" stroke-width="1.5"/>
-      <path d="M12 28l38 22 38-22M50 50v44" stroke="rgba(255,255,255,.45)" stroke-width="1.5"/>
-    </svg>
-    <button type="button" class="modal-close" id="modal-close" aria-label="閉じる">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
-      </svg>
-    </button>
-    <span class="modal-chip"><i aria-hidden="true"></i><span id="modal-status"></span></span>
-    <h3 id="modal-title"></h3>
-    <div class="modal-desc" id="modal-desc"></div>
-    <div class="modal-links" id="modal-links"></div>
-    <div class="modal-tags" id="modal-tags"></div>
-    <div class="modal-meta">
-      <span>カテゴリ<b id="modal-cat"></b></span>
-      <span>状態<b id="modal-state"></b></span>
-    </div>
-  </div>
-</div>
 
 <script src="js/main.js" defer></script>
 </body>
