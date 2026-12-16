@@ -24,18 +24,22 @@
 </header>
 <main>
   <article class="work-detail surface">
-    <p class="work-status"><i aria-hidden="true"></i>完成間近</p>
+    <p class="work-status"><i aria-hidden="true"></i>完成</p>
     <h1>Split Tunnel</h1>
     <div class="work-desc">
-      <p>指定したアプリだけVPNを通す、Windows向けアプリ。WireGuardエンジン内蔵で、別途インストール不要。他のアプリは通常回線のまま。</p>
+      <p>指定したアプリだけVPNを通し、他のアプリは通常回線のままにする、Windows向けアプリ。Rust製。</p>
+      <p>WireGuardの設定ファイル（.conf）を読み込んで接続する。VPNエンジンは内蔵しているので、別途VPNソフトをインストールする必要はない。起動中のアプリも含め、リストに入れた実行ファイルだけがVPN経由になる。</p>
+      <p>開発環境での実測では、対象にしたブラウザだけが海外の出口になり、対象外のブラウザは日本の出口のままだった。同じサイトを開いても出口が分かれることを確認済み。</p>
+      <p>管理者権限の確認は初回のセットアップ時だけで、以降はそのまま接続できる。配布はインストーラー1ファイルの形。</p>
     </div>
 
     <div class="work-tags">
       <span>Rust</span>
       <span>VPN</span>
+      <span>WireGuard</span>
       <span>Windows</span>
     </div>
-    <div class="work-foot"><span>カテゴリ <b>Rust</b></span><span>状態 <b>完成間近</b></span></div>
+    <div class="work-foot"><span>カテゴリ <b>Rust</b></span><span>状態 <b>完成</b></span></div>
     <svg class="cube" viewBox="0 0 100 100" fill="none" aria-hidden="true">
       <path d="M50 6 88 28v44L50 94 12 72V28L50 6Z" stroke="#9e2b3f" stroke-width="1.5"/>
       <path d="M12 28l38 22 38-22M50 50v44" stroke="rgba(255,255,255,.45)" stroke-width="1.5"/>
