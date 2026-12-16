@@ -663,3 +663,5 @@ html{font-size:13.5px}
 .work h3{font-size:clamp(26px,3.2vw,38px);font-weight:800}
 .work p{font-size:14.5px;color:rgba(255,255,255,.62)}
 .about .bio p{color:rgba(255,255,255,.78)}
+.hero-who{line-height:1.35;padding-top:4px}
+.hero-main h1{line-height:1.15}
