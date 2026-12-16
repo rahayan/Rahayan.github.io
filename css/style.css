@@ -654,3 +654,7 @@ html{font-size:13.5px}
 .work-row:hover,.link-row:hover{border-color:rgba(196,30,58,.65)}
 .work .meta .cat{text-transform:none;letter-spacing:.08em}
 #clock.tick{animation:none}
+.hero{padding-top:0}
+.hero-main h1{margin:.08em 0 0}
+.hero-who{margin-top:6px}
+.hero-meta{margin-top:18px}
