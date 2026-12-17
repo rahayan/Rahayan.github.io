@@ -219,6 +219,21 @@
     };
     requestAnimationFrame(raf);
   }
+  // works: collapse beyond 5 behind もっと見る
+  var works = document.querySelectorAll('#works .work');
+  var moreBtn = document.querySelector('.works-more');
+  if (moreBtn && works.length > 5) {
+    var extra = Array.prototype.slice.call(works, 5);
+    extra.forEach(function(w){ w.classList.add('work-hidden'); });
+    moreBtn.hidden = false;
+    moreBtn.querySelector('.works-more-count').textContent = 'あと' + extra.length + '件';
+    moreBtn.addEventListener('click', function(){
+      var open = moreBtn.getAttribute('aria-expanded') === 'true';
+      extra.forEach(function(w){ w.classList.toggle('work-hidden', open); });
+      moreBtn.setAttribute('aria-expanded', String(!open));
+      moreBtn.querySelector('.works-more-label').textContent = open ? 'もっと見る' : '閉じる';
+    });
+  }
 })();
 
 /* loading screen: show at least 0.5s */
